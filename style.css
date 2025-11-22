@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.title {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px #00e6ff, 0 0 20px #00e6ff;
+}
+
+/* Display */
+#display {
+  font-size: 3.5rem;
+  margin: 20px 0;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px #00ffea, 0 0 30px #00ffea;
+  animation: glow 1.5s infinite;
+}
+
+/* Buttons */
+.buttons button {
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 8px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+#start {
+  background: linear-gradient(45deg, #00c853, #b2ff59);
+  box-shadow: 0 0 15px #00c853;
+}
+
+#stop {
+  background: linear-gradient(45deg, #ff3d00, #ff9100);
+  box-shadow: 0 0 15px #ff3d00;
+}
+
+#reset {
+  background: linear-gradient(45deg, #2979ff, #00e5ff);
+  box-shadow: 0 0 15px #2979ff;
+}
+
+/* Hover effects */
+.buttons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #fff;
+}
+
+/* Glow animation */
+@keyframes glow {
+  0% { text-shadow: 0 0 10px #00ffea; }
+  50% { text-shadow: 0 0 25px #00ffea, 0 0 35px #00e6ff; }
+  100% { text-shadow: 0 0 10px #00ffea; }
+}
